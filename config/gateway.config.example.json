@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "serviceName": "omniroute-local-gateway",
+  "server": {
+    "bindHost": "127.0.0.1",
+    "port": "<GATEWAY_PORT>",
+    "requestTimeoutMs": 30000,
+    "allowNonLoopback": false
+  },
+  "authentication": {
+    "required": true,
+    "scheme": "bearer",
+    "apiKeyEnv": "OMNIROUTE_API_KEY",
+    "rejectUnauthenticatedStatus": 401
+  },
+  "providers": [
+    {
+      "id": "nvidia-nim",
+      "enabled": true,
+      "priority": 1,
+      "baseUrl": "<NVIDIA_NIM_BASE_URL>",
+      "apiKeyEnv": "NVIDIA_NIM_API_KEY",
+      "timeoutMs": 30000,
+      "models": {
+        "reasoning": "<MODEL_REASONING_ID>",
+        "coding": "<MODEL_CODING_ID>",
+        "documentation": "<MODEL_DOCUMENTATION_ID>"
+      }
+    }
+  ],
+  "routing": {
+    "defaultProvider": "nvidia-nim",
+    "enableFallback": true,
+    "fallbackOrder": [
+      "nvidia-nim"
+    ],
+    "circuitBreaker": {
+      "failureThreshold": 3,
+      "resetTimeoutMs": 60000
+    }
+  },
+  "logging": {
+    "level": "info",
+    "format": "json",
+    "logPromptBodies": false,
+    "logResponseBodies": false,
+    "redactHeaders": [
+      "Authorization",
+      "Proxy-Authorization",
+      "x-api-key",
+      "Cookie",
+      "Set-Cookie"
+    ],
+    "redactKeys": [
+      "api_key",
+      "apiKey",
+      "token",
+      "secret",
+      "password"
+    ]
+  }
+}

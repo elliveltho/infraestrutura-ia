@@ -1,0 +1,36 @@
+# Segredos e variáveis de ambiente locais
+.env
+.env.*
+*.local.env
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+*.crt
+
+# Configurações locais não sanitizadas
+config/*.local.json
+config/gateway.config.json
+!config/gateway.config.example.json
+
+# Logs, caches e artefatos temporários
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+*.bak
+.cache/
+
+# Artefatos de sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/settings.json
+.idea/
+
+# Relatórios locais de auditoria e varredura
+reports/
+gitleaks-report*.json
+gitleaks-report*.sarif
