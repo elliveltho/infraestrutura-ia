@@ -97,3 +97,23 @@ Remove-Item Env:OMNIROUTE_API_KEY, Env:NVIDIA_NIM_API_KEY -ErrorAction SilentlyC
 3. **Menor Privilégio**: cada subagente atua apenas dentro do escopo, das ferramentas e do nível de autonomia atribuídos.
 4. **Determinismo antes de Inferência**: validações de segurança, sintaxe e política são executadas por ferramentas determinísticas, não apenas por julgamento probabilístico do modelo.
 5. **Zero-Leak Contínuo**: toda alteração passa por revisão editorial e varredura automatizada com Gitleaks.
+
+---
+
+## Licença
+
+Distribuído sob a licença MIT. Consulte [LICENSE](LICENSE) para detalhes.
+
+---
+
+## Portfólio e Ecossistema
+
+Parte do portfólio técnico de [**Elliveltho Barbosa**](https://github.com/elliveltho) — explore os demais projetos relacionados:
+
+| Projeto | Foco |
+| :--- | :--- |
+| [**m365-toolkit**](https://github.com/elliveltho/m365-toolkit) | Toolkit PowerShell 7 *read-only* para auditoria e governança Microsoft 365 (`MS-102`) |
+| [**m365-places-qr-checkin**](https://github.com/elliveltho/m365-places-qr-checkin) | Solução de check-in com QR Code integrada ao ecossistema Microsoft 365 |
+| [**certifica-studio**](https://github.com/elliveltho/certifica-studio) | Engenharia de conteúdo educacional e laboratórios isolados para certificações Microsoft |
+
+<sub>Mantido por [Elliveltho Barbosa](https://github.com/elliveltho) · Perfil principal: [github.com/elliveltho](https://github.com/elliveltho)</sub>
